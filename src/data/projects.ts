@@ -10,6 +10,7 @@ export const projects: Project[] = [
     description: "A full-stack AI resume analyzer that estimates job compatibility and provides evidence-based strengths, gaps, recommendations, and Gemini-powered improvement suggestions.",
     image: "/images/projects/resumeiq-preview.svg",
     technologies: ["React", "Vite", "Node.js", "MongoDB", "Gemini API"],
+    liveUrl: "https://resumeiq-ai-psi.vercel.app/",
     githubUrl: "https://github.com/AR-BeGiNnErDeVElOpEr/ResumeIQ-AI",
     featured: true,
     purpose: "Help job seekers compare resume evidence with a target role and identify practical ways to improve their application.",
